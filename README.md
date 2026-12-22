@@ -2,15 +2,15 @@
 
 I turn scattered company data into assistants that people can check and trust. I've spent 3+ years at Bosch taking AI from first prototype to daily use, across data pipelines, evaluation and dashboards.
 
-**[Portfolio](https://bindunayak.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/bindhushreem)** &nbsp;·&nbsp; **[Blog](https://bindutech.hashnode.dev)**
+**[Portfolio](https://bindhushree-m.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/bindhushreem)** &nbsp;·&nbsp; **[Blog](https://bindutech.hashnode.dev)**
 
 ## Farmwork: crop help by voice
 
-<a href="https://github.com/bindunayak/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025"><img src="assets/farmwork.svg" alt="A farmer asks in Kannada about black spots on tomato leaves. Farmwork answers that it looks like tomato early blight, and names its source, University of Minnesota Extension." width="100%"></a>
+<a href="https://github.com/bindhushree-m/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025"><img src="assets/farmwork.svg" alt="A farmer asks in Kannada about black spots on tomato leaves. Farmwork answers that it looks like tomato early blight, and names its source, University of Minnesota Extension." width="100%"></a>
 
 A farmer can ask in Kannada or English and hear an answer with its source. When it isn't sure, it says so and gives the free farmer helpline. The idea **won Google Agentic AI Day 2025**, and this is a new open version you can run.
 
-**[See the code](https://github.com/bindunayak/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**
+**[See the code](https://github.com/bindhushree-m/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**
 
 ## My work at Bosch
 
