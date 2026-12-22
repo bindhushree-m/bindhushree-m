@@ -21,8 +21,6 @@ A farmer can ask in Kannada or English and hear an answer with its source. When 
 | Test models that spot unusual results | Shortened test cycles by **30%** |
 | Splunk and Power BI dashboards | Used across **70+ projects** |
 
-This code is private, so you won't find it here.
-
 ## Skills
 
 | Area | What I use |
