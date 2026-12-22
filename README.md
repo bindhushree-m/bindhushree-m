@@ -1,24 +1,29 @@
-<h1 align="center">Hi 👋, I'm Bindhushree M</h1>
-<h3 align="center">AI engineer building RAG and generative AI systems people can trust</h3>
+<img src="assets/hero.svg" alt="Bindhushree M. I build AI that shows its source. AI engineer at Bosch Global Software Technologies, Bangalore." width="100%">
 
-- 🔭 I work on **enterprise generative AI and data pipelines** at Bosch Global Software Technologies
-- 🏆 **Winner**, Google Agentic AI Day 2025, and **runner-up**, Bosch Hackathon 2025
-- 🌾 See my project **[Farmwork](https://github.com/bindunayak/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**: crop help for farmers in Kannada, by voice
-- 🌱 I'm going deeper into **system design and AI products**
-- 🎓 B.Tech in Computer Science, REVA University, and Executive Programme in Business Management, **ISB**
-- 💬 Ask me about **RAG, AI agents, LLM evaluation, Python and Splunk dashboards**
-- 👩‍💻 See all my work on my **[portfolio](https://bindunayak.github.io)**
-- ⚡ Fun fact: I built a sideways **Tetris game** with an Arduino and LED displays
+I turn scattered company data into assistants that people can check and trust. I've spent 3+ years at Bosch taking AI from first prototype to daily use, across data pipelines, evaluation and dashboards.
 
-### Work I'm proud of
+**[Portfolio](https://bindunayak.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/bindhushreem)** &nbsp;·&nbsp; **[Blog](https://bindutech.hashnode.dev)**
 
-- Built data pipelines that feed AI assistants from **20+ enterprise sources**
-- Led a requirement-matching tool that cut manual analysis by **about 40%**
-- Built Splunk and Power BI dashboards across **70+ projects**
+## Farmwork: crop help by voice
 
-My work at Bosch is private, so you won't find that code here.
+<a href="https://github.com/bindunayak/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025"><img src="assets/farmwork.svg" alt="A farmer asks in Kannada about black spots on tomato leaves. Farmwork answers that it looks like tomato early blight, and names its source, University of Minnesota Extension." width="100%"></a>
 
-### Skills
+A farmer can ask in Kannada or English and hear an answer with its source. When it isn't sure, it says so and gives the free farmer helpline. The idea **won Google Agentic AI Day 2025**, and this is a new open version you can run.
+
+**[See the code](https://github.com/bindunayak/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**
+
+## My work at Bosch
+
+| What I built | What it did |
+|---|---|
+| Data pipelines and a context catalogue for AI assistants | Brought **20 sources** together |
+| A tool that matches requirements across versions | Cut manual analysis by **40%** |
+| Test models that spot unusual results | Shortened test cycles by **30%** |
+| Splunk and Power BI dashboards | Used across **70+ projects** |
+
+This code is private, so you won't find it here.
+
+## Skills
 
 | Area | What I use |
 |---|---|
@@ -30,31 +35,33 @@ My work at Bosch is private, so you won't find that code here.
 | **Product and business** | Product roadmaps, requirements, stakeholder management, business strategy |
 | **Communication** | Clear demos, AI training sessions, reports for senior leaders |
 
-### Languages and tools
+## Languages and tools
 
 <p>
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" title="AWS" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/gitlab/gitlab-original.svg" alt="GitLab" title="GitLab" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/confluence/confluence-original.svg" alt="Confluence" title="Confluence" width="40" height="40">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40">&nbsp;
+  <img src="assets/tools/python.svg" alt="Python" title="Python" width="48" height="48">
+  <img src="assets/tools/numpy.svg" alt="NumPy" title="NumPy" width="48" height="48">
+  <img src="assets/tools/pandas.svg" alt="Pandas" title="Pandas" width="48" height="48">
+  <img src="assets/tools/apachespark.svg" alt="Apache Spark" title="Apache Spark" width="48" height="48">
+  <img src="assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="assets/tools/fastapi.svg" alt="FastAPI" title="FastAPI" width="48" height="48">
+  <img src="assets/tools/azure.svg" alt="Azure" title="Azure" width="48" height="48">
+  <img src="assets/tools/amazonwebservices.svg" alt="AWS" title="AWS" width="48" height="48">
+  <img src="assets/tools/googlecloud.svg" alt="Google Cloud" title="Google Cloud" width="48" height="48">
+  <img src="assets/tools/docker.svg" alt="Docker" title="Docker" width="48" height="48">
+  <img src="assets/tools/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="48" height="48">
+  <img src="assets/tools/jenkins.svg" alt="Jenkins" title="Jenkins" width="48" height="48">
+  <img src="assets/tools/git.svg" alt="Git" title="Git" width="48" height="48">
+  <img src="assets/tools/gitlab.svg" alt="GitLab" title="GitLab" width="48" height="48">
+  <img src="assets/tools/jira.svg" alt="Jira" title="Jira" width="48" height="48">
+  <img src="assets/tools/confluence.svg" alt="Confluence" title="Confluence" width="48" height="48">
+  <img src="assets/tools/splunk.svg" alt="Splunk" title="Splunk" width="48" height="48">
+  <img src="assets/tools/matlab.svg" alt="MATLAB" title="MATLAB" width="48" height="48">
+  <img src="assets/tools/arduino.svg" alt="Arduino" title="Arduino" width="48" height="48">
 </p>
 
-### Connect with me
+## Awards and education
 
-<p>
-  <a href="https://www.linkedin.com/in/bindhushreem"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="36" height="36"></a>
-</p>
-
-[LinkedIn](https://www.linkedin.com/in/bindhushreem) · [Portfolio](https://bindunayak.github.io) · [Blog](https://bindutech.hashnode.dev)
+- **Winner**, Google Agentic AI Day 2025
+- **Runner-up**, Bosch Hackathon 2025
+- **Executive Master Program in Business Management**, Indian School of Business (ISB), 2026
+- **B.Tech in Computer Science**, REVA University, CGPA 9.1
