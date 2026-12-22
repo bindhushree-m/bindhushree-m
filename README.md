@@ -8,11 +8,12 @@ I turn scattered company data into assistants that people can check and trust. I
 
 <a href="https://github.com/bindhushree-m/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025"><img src="assets/farmwork.svg" alt="A farmer asks in Kannada about black spots on tomato leaves. Farmwork answers that it looks like tomato early blight, and names its source, University of Minnesota Extension." width="100%"></a>
 
-A farmer can ask in Kannada or English and hear an answer with its source. When it isn't sure, it says so and gives the free farmer helpline. The idea **won Google Agentic AI Day 2025**, and this is a new open version you can run.
+A farmer can ask in Kannada or English and hear an answer with its source. The idea **won Google Agentic AI Day 2025**. **[See the code](https://github.com/bindhushree-m/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**
 
-**[See the code](https://github.com/bindhushree-m/AI-Powered-Agri-Assistant-Agentic-AI-Day-2025)**
+## Experience
 
-## My work at Bosch
+**Software Engineer**, Bosch Global Software Technologies<br>
+July 2023 to present
 
 | What I built | What it did |
 |---|---|
@@ -20,6 +21,12 @@ A farmer can ask in Kannada or English and hear an answer with its source. When 
 | A tool that matches requirements across versions | Cut manual analysis by **40%** |
 | Test models that spot unusual results | Shortened test cycles by **30%** |
 | Splunk and Power BI dashboards | Used across **70+ projects** |
+
+**Software Engineer, AI Intern**, Bosch Global Software Technologies<br>
+November 2022 to May 2023
+
+- Supported delivery of machine learning product modules
+- Managed microservice deployments and API integrations
 
 ## Skills
 
